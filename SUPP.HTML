@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Manasvi 🎉</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle, #ff4b2b, #ff416c);
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 65px;
+    margin-top: 40px;
+    animation: glow 2s infinite alternate;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 40px #ffd700; }
+}
+
+.cake {
+    font-size: 120px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-25px); }
+}
+
+.message {
+    width: 70%;
+    margin: auto;
+    font-size: 22px;
+    background: rgba(255,255,255,0.15);
+    padding: 25px;
+    border-radius: 20px;
+}
+
+button {
+    padding: 15px 35px;
+    border-radius: 30px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    background: gold;
+    color: black;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+}
+
+.balloon {
+    position: absolute;
+    bottom: -100px;
+    font-size: 40px;
+    animation: floatUp 6s infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-110vh); }
+}
+
+.firework {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    animation: explode 1.5s infinite;
+}
+
+@keyframes explode {
+    0% { transform: scale(0); opacity: 1; }
+    100% { transform: scale(6); opacity: 0; }
+}
+
+.photo {
+    margin-top: 20px;
+}
+
+.photo img {
+    width: 200px;
+    border-radius: 20px;
+    border: 4px solid white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<h1>🎉 Happy Birthday Manasvi 🎉</h1>
+<h2>Today the world got brighter ✨</h2>
+
+<div class="cake">🎂</div>
+
+<div class="message">
+Dear Manasvi 💖<br><br>
+May your birthday be filled with love, laughter, surprises,
+and beautiful memories. May all your dreams come true and your
+smile never fade. You are truly special 🌸✨  
+<br><br>
+Enjoy your day to the fullest! 🎈🎁
+</div>
+
+<br>
+
+<div class="photo">
+    <!-- Replace src with Manasvi's photo if you want -->
+    <img src="https://via.placeholder.com/200" alt="Manasvi">
+</div>
+
+<br><br>
+
+<button onclick="surprise()">Click for Surprise 🎁</button>
+
+<script>
+function surprise() {
+    alert("🎂💖 Happy Birthday Manasvi! You are amazing 🎉✨");
+}
+
+// Balloons
+for (let i = 0; i < 15; i++) {
+    let b = document.createElement("div");
+    b.className = "balloon";
+    b.innerHTML = "🎈";
+    b.style.left = Math.random() * 100 + "vw";
+    b.style.animationDuration = (Math.random() * 3 + 4) + "s";
+    document.body.appendChild(b);
+}
+
+// Fireworks
+setInterval(() => {
+    let f = document.createElement("div");
+    f.className = "firework";
+    f.style.left = Math.random() * 100 + "vw";
+    f.style.top = Math.random() * 100 + "vh";
+    f.style.background = `hsl(${Math.random()*360},100%,50%)`;
+    document.body.appendChild(f);
+    setTimeout(() => f.remove(), 1500);
+}, 300);
+</script>
+
+</body>
+</html>
